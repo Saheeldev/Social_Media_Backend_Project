@@ -9,6 +9,6 @@ const postSchema = new mongoose.Schema({
     }
 })
 
-const postModel = mongooose.model("post", postSchema)
+const postModel = mongoose.model("post", postSchema)
 
 module.exports = postModel;
